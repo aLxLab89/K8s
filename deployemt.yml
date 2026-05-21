@@ -12,7 +12,7 @@ spec:
    - name: web
      image: nginx
      imagePullPolicy: IfNotPresent
- replicas: 2
+ replicas: 6
  selector:
   matchLabels:
    app: nginx
