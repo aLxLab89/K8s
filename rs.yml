@@ -1,0 +1,18 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+ name: myrs
+spec:
+ template:
+  metadata:
+   labels:
+    app: myapp
+  spec:
+   containers:
+   - name: c1
+     image: your_username/ecom-web:v2
+     imagePullPolicy: IfNotPresent
+ selector:
+  matchLabels:
+   app: myapp
+ replicas: 3
